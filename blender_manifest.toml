@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "quick_mesh_playblast"
+version = "1.2.0"
+name = "Quick Mesh Playblast (Anim & Focus Preview)"
+tagline = "Fast animation and camera-focus playblasts in 1080p/720p using Viewport, Workbench, EEVEE Next, or Cycles GPU"
+maintainer = "Pablo Tamariz"
+type = "add-on"
+
+website = "https://github.com/PabloTamarizCajas/Blender_Quick_Playblast"
+tags = ["Render", "Animation"]
+
+blender_version_min = "4.2.0"
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
